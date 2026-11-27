@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Rodillo de liberación miofascial">
+  <rect width="800" height="600" fill="#f0fdfa"/>
+  <circle cx="640" cy="450" r="100" fill="#0f766e" opacity=".07"/>
+  <circle cx="150" cy="140" r="70" fill="#f59e0b" opacity=".12"/>
+  <ellipse cx="410" cy="450" rx="250" ry="30" fill="#115e59" opacity=".12"/>
+  <g transform="rotate(-8 400 350)">
+    <!-- cuerpo del rodillo -->
+    <rect x="230" y="300" width="340" height="110" rx="55" fill="#0f766e"/>
+    <ellipse cx="230" cy="355" rx="34" ry="55" fill="#115e59"/>
+    <ellipse cx="570" cy="355" rx="34" ry="55" fill="#0f766e"/>
+    <ellipse cx="570" cy="355" rx="34" ry="55" fill="#34d399" opacity=".25"/>
+    <!-- ranuras -->
+    <path d="M300 305 L300 405" stroke="#115e59" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+    <path d="M360 302 L360 408" stroke="#115e59" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+    <path d="M420 302 L420 408" stroke="#115e59" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+    <path d="M480 305 L480 405" stroke="#115e59" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+    <!-- brillo -->
+    <path d="M270 320 C320 306 470 306 540 320" stroke="#99f6e4" stroke-width="8" stroke-linecap="round" fill="none" opacity=".8"/>
+  </g>
+  <!-- etiqueta -->
+  <rect x="580" y="150" width="90" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="4"/>
+  <rect x="594" y="164" width="60" height="8" rx="4" fill="#0f766e"/>
+  <rect x="594" y="180" width="42" height="7" rx="3" fill="#94a3b8"/>
+</svg>

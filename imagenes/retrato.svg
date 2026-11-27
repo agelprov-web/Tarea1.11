@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Retrato de Lucía Ferrer, fisioterapeuta">
+  <defs>
+    <linearGradient id="bgp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#f0fdfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bgp)"/>
+  <circle cx="120" cy="150" r="90" fill="#f59e0b" opacity=".18"/>
+  <circle cx="500" cy="620" r="130" fill="#0f766e" opacity=".08"/>
+  <circle cx="480" cy="160" r="26" fill="#0f766e" opacity=".15"/>
+  <!-- hombros / polo -->
+  <path d="M120 800 C120 600 190 540 300 540 C410 540 480 600 480 800 Z" fill="#0f766e"/>
+  <path d="M250 560 L300 640 L350 560 L330 545 L270 545 Z" fill="#0e6b63"/>
+  <!-- cuello -->
+  <rect x="265" y="470" width="70" height="90" rx="30" fill="#e8b58a"/>
+  <!-- cara -->
+  <ellipse cx="300" cy="380" rx="115" ry="135" fill="#f2c9a0"/>
+  <!-- orejas -->
+  <ellipse cx="185" cy="390" rx="20" ry="30" fill="#e8b58a"/>
+  <ellipse cx="415" cy="390" rx="20" ry="30" fill="#e8b58a"/>
+  <!-- pelo -->
+  <path d="M180 380 C170 230 230 190 300 190 C370 190 430 230 420 380 C400 300 380 280 360 300 C340 250 260 250 240 300 C220 280 200 300 180 380 Z" fill="#3f2a1d"/>
+  <path d="M180 380 C160 440 165 520 190 560 C180 500 195 440 205 410 Z" fill="#3f2a1d"/>
+  <path d="M420 380 C440 440 435 520 410 560 C420 500 405 440 395 410 Z" fill="#3f2a1d"/>
+  <!-- cejas -->
+  <path d="M235 345 C250 335 270 335 282 342" stroke="#3f2a1d" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M318 342 C330 335 350 335 365 345" stroke="#3f2a1d" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- ojos -->
+  <ellipse cx="255" cy="378" rx="12" ry="15" fill="#1e293b"/>
+  <ellipse cx="345" cy="378" rx="12" ry="15" fill="#1e293b"/>
+  <circle cx="259" cy="373" r="4" fill="#ffffff"/>
+  <circle cx="349" cy="373" r="4" fill="#ffffff"/>
+  <!-- nariz -->
+  <path d="M300 385 C295 405 292 418 302 424" stroke="#d99c6e" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- sonrisa -->
+  <path d="M262 455 C285 480 315 480 338 455" stroke="#b5654a" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- mejillas -->
+  <circle cx="225" cy="425" r="16" fill="#f59e0b" opacity=".18"/>
+  <circle cx="375" cy="425" r="16" fill="#f59e0b" opacity=".18"/>
+  <!-- tarjeta identificativa -->
+  <rect x="330" y="640" width="90" height="60" rx="8" fill="#ffffff"/>
+  <rect x="342" y="652" width="66" height="8" rx="4" fill="#0f766e"/>
+  <rect x="342" y="668" width="48" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="342" y="680" width="56" height="6" rx="3" fill="#94a3b8"/>
+</svg>

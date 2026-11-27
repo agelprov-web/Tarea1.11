@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Tratamiento de fisioterapia para la espalda">
+  <rect width="800" height="600" fill="#f0fdfa"/>
+  <rect y="470" width="800" height="130" fill="#d1fae5"/>
+  <circle cx="90" cy="90" r="60" fill="#f59e0b" opacity=".15"/>
+  <circle cx="720" cy="120" r="80" fill="#0f766e" opacity=".07"/>
+  <!-- camilla -->
+  <rect x="90" y="360" width="500" height="36" rx="18" fill="#115e59"/>
+  <rect x="110" y="396" width="16" height="80" rx="6" fill="#64748b"/>
+  <rect x="550" y="396" width="16" height="80" rx="6" fill="#64748b"/>
+  <rect x="110" y="352" width="460" height="12" rx="6" fill="#99f6e4"/>
+  <!-- paciente boca abajo -->
+  <circle cx="160" cy="320" r="26" fill="#f2c9a0"/>
+  <path d="M146 306 C148 288 172 288 176 306 C170 300 152 300 146 306 Z" fill="#3f2a1d"/>
+  <rect x="184" y="300" width="230" height="54" rx="27" fill="#ffffff"/>
+  <rect x="200" y="316" width="180" height="12" rx="6" fill="#99f6e4"/>
+  <!-- columna / puntos -->
+  <circle cx="250" cy="322" r="7" fill="#0f766e"/>
+  <circle cx="285" cy="322" r="7" fill="#0f766e"/>
+  <circle cx="320" cy="322" r="7" fill="#0f766e"/>
+  <circle cx="355" cy="322" r="7" fill="#0f766e"/>
+  <rect x="408" y="312" width="120" height="34" rx="17" fill="#1e293b"/>
+  <!-- terapeuta -->
+  <circle cx="600" cy="230" r="28" fill="#f2c9a0"/>
+  <path d="M572 218 C574 192 626 192 628 218 C620 208 580 208 572 218 Z" fill="#3f2a1d"/>
+  <path d="M568 260 C568 242 632 242 632 260 L640 360 L560 360 Z" fill="#0f766e"/>
+  <path d="M576 290 C540 300 480 310 380 322" stroke="#0f766e" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <circle cx="380" cy="322" r="14" fill="#f2c9a0"/>
+  <path d="M585 360 L578 450" stroke="#1e293b" stroke-width="17" stroke-linecap="round"/>
+  <path d="M622 360 L630 450" stroke="#1e293b" stroke-width="17" stroke-linecap="round"/>
+  <!-- escritorio lateral -->
+  <rect x="660" y="330" width="100" height="14" rx="7" fill="#0f766e"/>
+  <rect x="682" y="344" width="12" height="70" rx="6" fill="#64748b"/>
+  <rect x="726" y="344" width="12" height="70" rx="6" fill="#64748b"/>
+  <rect x="676" y="300" width="30" height="30" rx="4" fill="#f59e0b"/>
+  <path d="M700 316 h20 v8 h-20 z" fill="#0f766e"/>
+</svg>

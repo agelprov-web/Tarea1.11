@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Set de bandas elásticas de resistencia">
+  <rect width="800" height="600" fill="#f0fdfa"/>
+  <circle cx="650" cy="120" r="90" fill="#0f766e" opacity=".07"/>
+  <circle cx="150" cy="480" r="70" fill="#f59e0b" opacity=".12"/>
+  <rect x="120" y="110" width="560" height="400" rx="28" fill="#ffffff" stroke="#e2e8f0" stroke-width="4"/>
+  <ellipse cx="400" cy="430" rx="180" ry="26" fill="#115e59" opacity=".1"/>
+  <!-- banda teal -->
+  <ellipse cx="400" cy="230" rx="150" ry="46" fill="none" stroke="#0f766e" stroke-width="26"/>
+  <ellipse cx="400" cy="230" rx="150" ry="46" fill="none" stroke="#34d399" stroke-width="6" stroke-dasharray="18 22"/>
+  <!-- banda amber -->
+  <ellipse cx="400" cy="315" rx="150" ry="46" fill="none" stroke="#f59e0b" stroke-width="26"/>
+  <ellipse cx="400" cy="315" rx="150" ry="46" fill="none" stroke="#fde68a" stroke-width="6" stroke-dasharray="18 22"/>
+  <!-- banda gris -->
+  <ellipse cx="400" cy="400" rx="150" ry="46" fill="none" stroke="#64748b" stroke-width="26"/>
+  <ellipse cx="400" cy="400" rx="150" ry="46" fill="none" stroke="#cbd5e1" stroke-width="6" stroke-dasharray="18 22"/>
+  <!-- etiqueta -->
+  <rect x="600" y="140" width="60" height="40" rx="8" fill="#f59e0b"/>
+  <rect x="610" y="152" width="40" height="6" rx="3" fill="#ffffff"/>
+  <rect x="610" y="164" width="26" height="5" rx="2" fill="#ffffff"/>
+</svg>
